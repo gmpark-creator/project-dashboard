@@ -876,11 +876,11 @@ const PROJECTS = [
     platform: '웹 앱 + Windows 설치형 · Three.js 3D (빌드 없음)',
     status: 'in-progress',
     start: '2026-11-03',
-    latest: '2026-11-28',
+    latest: '2026-12-02',
     progress: 1,
     link: 'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/',
     preview: { type:'embed', height:640, items:[
-      { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/', label:'정적 미리보기 (newton '+'bcfa605'+', G44 시점) · ★설치 앱 최신은 codex ad91810 (11-28) — 그 뒤 기능(부산 7부두 VesselCore 접안 선박 보기: 외관·화물창·탱크 액체·밤 조명·계류줄·이 배로 입출항 보기 · G45~G53·세계 사무실·선박 브릿지·SNC LOGIX 경영진 사무실·선박 자동차 이동·해운대 도서관 열람실·부산 7부두 3D 하역·센텀 VesselCore 실행·세계지도 장소 모형 등)은 설치 앱에서만 — G44: 안내원이 엑셀 원본 직접 보기(칸 정보+화면 그림) · G42: 첨부가 대화를 막지 않음·첨부 빼기·.xls 직접 읽기·엑셀 음영 · G40: 안내원이 엑셀·양식 채우기·워드·PPT·PDF 파일 생성, Claude 생각 깊이 · G39: 늘 보이는 업데이트 단추 · G38: 스캔 PDF(여권 사본) 인식 · G37: 안내원 모델 선택(Claude 기본 Opus 5.5) · G36: 안내원 작업함·지도 위 업무함(설치형에서 동작) · G35: 선박 작게 + 어느 지도에서든 현재 위치 표지(미리보기는 AIS 저장본) · 광안대교 끼임 수정 · 구름·바다 물결 · G34: 세계 지도·룸 25곳·안내원 50명' },
+      { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/', label:'정적 미리보기 (newton '+'bcfa605'+', G44 시점) · ★설치 앱 최신은 codex 41d1f93 (12-02) — 그 뒤 기능(진도 해상풍력 애니메이션 1편·2편 A판/C판 · 부산 7부두 VesselCore 접안 선박 보기: 외관·화물창·탱크 액체·밤 조명·계류줄·이 배로 입출항 보기 · G45~G53·세계 사무실·선박 브릿지·SNC LOGIX 경영진 사무실·선박 자동차 이동·해운대 도서관 열람실·부산 7부두 3D 하역·센텀 VesselCore 실행·세계지도 장소 모형 등)은 설치 앱에서만 — G44: 안내원이 엑셀 원본 직접 보기(칸 정보+화면 그림) · G42: 첨부가 대화를 막지 않음·첨부 빼기·.xls 직접 읽기·엑셀 음영 · G40: 안내원이 엑셀·양식 채우기·워드·PPT·PDF 파일 생성, Claude 생각 깊이 · G39: 늘 보이는 업데이트 단추 · G38: 스캔 PDF(여권 사본) 인식 · G37: 안내원 모델 선택(Claude 기본 Opus 5.5) · G36: 안내원 작업함·지도 위 업무함(설치형에서 동작) · G35: 선박 작게 + 어느 지도에서든 현재 위치 표지(미리보기는 AIS 저장본) · 광안대교 끼임 수정 · 구름·바다 물결 · G34: 세계 지도·룸 25곳·안내원 50명' },
       { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/?map=world', label:'세계 지도 바로 열기 — AIS 선박 22척 실위치 · 핀 = 비행기' },
       { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/?map=busan', label:'부산 상세 지도 바로 열기 — 센텀 스카이비즈에서 시작 · 걷기 · 업무 거점 9곳' },
       { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo/', label:'(이전) 11-03 2D 도트 부산 필드맵' }
@@ -899,6 +899,9 @@ const PROJECTS = [
       { area: '게임 루프 · UI', tech: 'Vanilla JS, HTML5 · CSS', how: 'game.js — 키보드/클릭/모바일 조이스틱 이동, 충돌, 카메라, y정렬, 배·갈매기, 현수교 케이블, 미니맵, 업무 존 패널.' },
     ],
     issues: [
+      { type:'완료', title:'진도 해상풍력 2편 「설치와 운영」 A판·C판 (12-02 노트북 Claude, afe9b0f · 배포 41d1f93)', desc:'6분 54초 · 장 9개 · 자막 58개 · 자료 카드 22장(화면 오른쪽). 콘티 8~11단원 + 실무자 증언 본편: #2·#5 해상 설치(해무 대기·안전회의·침추→중간부이→메인부이→침추 #3·추가 체인) · #2 여름 수색·인양·재설치 · #6·#7·#8 증설 · 진도항로표지사무소 준공확인(설치일≠확인일) · 라이다·등명기 Fl(5) 20s·AIS · 남도드림 통선 월 점검(블루투스 점등·DGPS 허가/실측) · #5 유실·표류·애월 인양·복구 · 변경 절차 · 3편 예고. 진도 로비 「2편 · A판」「2편 · C판」. 검사 6종 PASS, 노트북 설치 앱 41d1f93 확인.' },
+      { type:'이슈', title:'1편 수정 지시(12-01 밤) 미반영 — 데스크탑에만 남음', desc:'1편 시청 뒤 수정 지시를 맡긴 채 집 데스크탑이 꺼져 GitHub에 올라가지 않았다. 지시 원문은 데스크탑 Claude 대화 기록, 고치다 만 파일은 데스크탑 작업폴더(agent-gorgo-earth-jindo-claude)에 있을 수 있음 → 집에서 복구·반영.' },
+      { type:'완료', title:'진도 해상풍력 1편 「바다를 쓸 수 있게 준비하기」 A판·C판 (12-01 집 데스크탑 Claude, 9bacc51·56b9f29 · 배포 03dd1bd)', desc:'7분 38초 · 장 8개 · 자막 65개. 콘티 1~7단원: 후보 해역·관할 협의·점용면적·허가·실시계획·등부표/AIS · EOLOS 입국·2+1 팀·PAT 원격 시험(인터텍 입회)·RAMS·출항 판단. 비교 시안 A·B·C 중 사용자 선택으로 A·C 두 판.' },
       { type:'완료', title:'7부두 VesselCore 접안 선박 보기 P0~P4 (11-27 집 데스크탑·노트북 Claude, 9f4a51f~4c1604f)', desc:'7부두 「VesselCore 선박」 단추 → VesselCore에 등록된 배를 72·73번 선석에 실제 크기로 접안(우현/좌현). 외관·보는 자리 5곳(P2) · 화물창 모드: 유리 선체·덮개 들기·창 껍데기·칸 격자·베이 번호·창 고르기·안벽 쪽 단면(P3) · 탱크 모드(P4, 노트북): 평형수·연료유·경유·청수·전체 탱크 단추, 채운 탱크에 물·기름이 찬 모습(액면 = VesselCore 측심표와 같은 계산), 이름표 「B3 · 65% · 105 m³ · 108 t」·구분별 합계, VesselCore 적하 상태 읽기 + 보기용 막대(저장 안 함). 보기 동안 하역 장부는 쓰지 않음. VesselCore 0.13.0 이상 필요. 시험 128항목 PASS, 노트북 설치 앱 4c1604f 확인.' },
       { type:'완료', title:'7부두 VesselCore 보기 P5 다듬기 (11-28 노트북 Claude, 14aa3c9)', desc:'VesselCore 선박 보기를 열면 72·73번에 보이는 배의 IMO가 VesselCore에 있을 때 그 배로 자동 접안(평소 7부두 장면·하역은 그대로) · 흘수 눈금(선수·중앙·선미 양현) · 밤 조명(갑판등·거주구 창·항해등) · 계류줄 4개 · 「이 배로 입항/출항 보기」(VesselCore 배 모델로 시뮬레이션, 돌아가면 같은 배로 보기) · 탱크 눌러 정보 카드. 흘수는 설계 흘수(AIS 자료에 흘수 없음). 시험 147항목·7부두 회귀 31종 PASS, 노트북 설치 앱 확인.' },
       { type:'이슈', title:'다음: 7부두 VesselCore 보기 P6 — 3대 PC 설치 확인 (박사 확인 후)', desc:'집·사무실 PC 설치 앱 업데이트 후 JI YUN 16 접안·화물창·평형수 화면 확인(노트북은 확인 완료). 실제 배는 아직 저장된 적하 상태 0개 — VesselCore Ship Technical에서 저장하면 고르고에 바로 나옴. 적하 상태 흘수·트림은 본선 복원성 자료가 오면. 노트북 pier7-qa 1종은 변경 전부터 실패(느린 시험 그리기).' },
