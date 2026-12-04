@@ -666,6 +666,20 @@
       ? `<ul class="proj-stack">${p.stack.map(t => `<li>${escapeHtml(t)}</li>`).join('')}</ul>`
       : '';
 
+    const inventory = p.inventory?.length ? `
+      <section class="proj-stackdetail" aria-label="자료 현황">
+        <div class="stackdetail-head"><strong>자료 현황</strong></div>
+        <div class="stackdetail-list">
+          ${p.inventory.map(item => `
+            <div class="stack-row">
+              <div class="stack-area">${escapeHtml(item.area)}</div>
+              <p class="stack-how">${escapeHtml(item.detail)}</p>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    ` : '';
+
     const sdArr = (p.stackDetail || []);
     const stackDetail = sdArr.length ? `
       <div class="proj-stackdetail">
@@ -780,6 +794,8 @@
             ? `<div class="proj-summary proj-summary--fit">${p.summary.split('\n').map(l => l.replace(/\s+$/, '')).filter(l => l !== '').map(l => `<span class="psum-line">${escapeHtml(l)}</span>`).join('')}</div>`
             : `<p class="proj-summary">${escapeHtml(p.summary)}</p>`) : ''}
           ${p.method  ? `<p class="proj-method">${escapeHtml(p.method)}</p>`  : ''}
+
+          ${inventory}
 
           ${stack}
 

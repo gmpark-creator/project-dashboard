@@ -1026,6 +1026,53 @@ const PROJECTS = [
       { date:'2026-11-28', title:'프로젝트 #16 등록 · 데스크탑 인계', desc:'설계 문서와 다음 검증 항목을 비공개 저장소에서 이어갈 수 있도록 정리했다.', isCore:true },
       { date:'2026-11-27', title:'가제 마디터 · 초기 설계 기록', desc:'Windows용 개인 작곡 도구의 초기 제작 가능성과 MIDI·음원 확장 계획을 기록했다.' }
     ]
+  },
+  {
+    id: 'vesselcore',
+    no: 17,
+    name: 'VesselCore',
+    subtitle: '컨테이너 양적하 계획, 관계기관 서류, 선박 기술자료, AIS 추적을 한곳에서 여는 Windows 앱',
+    icon: 'ship',
+    platform: 'Windows x64 데스크탑 앱',
+    status: 'in-progress',
+    start: '2026-11-18',
+    latest: '2026-12-04',
+    link: 'https://gmpark-creator.github.io/vesselcore-releases/',
+    summary: 'VesselCore 0.15.4를 Windows 설치본과 자동 업데이트 채널로 배포했다. CSP, Port Formalities, Ship Technical, AIS Ship Tracker의 네 작업 화면을 제공한다.',
+    method: '자료 건수는 2026-12-04 노트북 실사용 작업공간의 스냅샷이다. 시험용 자료는 집계에서 제외했다. 업무 원본과 인원 기록은 로컬 및 비공개 작업공간에서 관리한다.',
+    inventory: [
+      { area: 'CSP · 선박 정의와 플랜', detail: '선박 정의 3척·개정 7건(활성 1건), 저장 플랜 3건(CLL 기반 2건, BAPLIE 1.5 입력 스냅샷 1건). 선박 제원·베이/열/단·20′/40′ 슬롯·해치·거주구·스택 중량·적재 규칙과 개정 이력을 관리한다.' },
+      { area: 'CSP · 입력과 출력', detail: 'BAPLIE EDI, CASP ASC·DEF, 일반배치도·STOWAGE/Bay Plan PDF·스캔, CLL Excel/CSV, 스택 중량표와 선박 사양을 읽는다. GSP·베이플랜·해치도·화물 목록과 SVG·PNG·PDF·DXF·CSV·JSON, 근거가 있는 EDI/ASC 교환 파일을 생성한다. 작업공간에서 CSP 원본·첨부 블롭 17개를 확인했다.' },
+      { area: 'Ship Technical · 선박·도면', detail: '선박 6척, 도면 대장 25건. 일반배치도 6, 컨테이너 배치도 4, 용적도 4, 탱크 용량표 3, 선박 자료표 7, 기타 자료 1건이다. 도면·증서 대장이 참조하는 작업공간의 고유 보관 파일은 67개다.' },
+      { area: 'Ship Technical · 증서·치수', detail: '증서·공식 확인서 등 대장 43건과 참고자료 5건. 등록·톤수·선급·안전구조/설비/무선·만재흘수선·ISM/ISPS·MLC·환경·위생·최소안전승무·장비 자료를 관리한다. 치수표에 주요 제원 16개와 장비·용량·문서 근거 등 추가 항목 70개를 기록했다.' },
+      { area: 'Ship Technical · 탱크·3D', detail: '탱크 대장 5척에 탱크·구획 215기와 화물창 13개가 있다. 평형수, 연료유, 경유, 청수, 윤활유, 슬러지·빌지·오수와 기타 구획을 포함한다. 도면 연결 자료 2척과 GA 기반 외형 3D를 확인했다. GEO ENERGY에는 밀봉 담수 밸러스트·기타 탱크 10기, 항해·통신 장비와 추가 증서를 등록했다.' },
+      { area: 'Ship Technical · 복원성·PSC', detail: '복원성·종강도 계산 모듈에 정수력·KN 곡선·경하중량·탱크 FSM·적하 상태·허용 전단력/모멘트 자료를 넣을 수 있다. 이 작업공간에는 실선 계산용 복원성 자료와 저장 적하 상태가 아직 없다. PSC 앱 화면은 대표선 1척의 4개 구역과 점검 사례를 표시한다. KR 2025년 1분기 PSC 보고서의 추출 항목 1,111건은 외부 업무자료로 관리한다.' },
+      { area: 'Port Formalities · 관계기관', detail: '세관 내·외국인 승선신고서, 항만공사 부두출입증 신청 묶음, 출입국 선원명부 및 EDI 정정·삭제 신청서의 5개 유형을 지원한다. 여권·명부·PDF/사진에서 읽은 인원 후보, 항만·국적·직책·일자와 작업 이력을 관리하고 Excel·PDF·HWP를 만든다.' },
+      { area: 'AIS Ship Tracker · 외부 데이터', detail: '온라인 All Fleets 화면을 앱에 불러와 일반·교와 선단의 위치와 항적을 조회한다. 위치 데이터는 연동 서비스에서 들어온다. Agent Gorgo 7부두는 VesselCore의 읽기 전용 CLI로 선체·상부 구조·화물창·탱크 모델을 받는다.' },
+      { area: '저장·동기화', detail: '비공개 GitHub 작업공간에 CSP 선박 정의·개정과 저장 플랜, Ship Technical 도면·증서 원본과 치수·탱크 자료를 동기화한다. CSP 입력 원본·생성 산출물은 각 PC에서 보관한다. 관계기관 작업 기록은 별도 저장 단위를 쓰며 도면·증서 원본은 SHA-256으로 식별한다.' }
+    ],
+    stack: ['Electron', 'TypeScript', 'JavaScript', 'Node.js', 'Python', 'Three.js', 'PDF.js', 'Tesseract.js', 'Playwright'],
+    stackDetail: [
+      { area: 'Windows 앱·UI', tech: 'Electron, Node.js, JavaScript, HTML5, CSS3, Lucide, Pretendard', how: 'Electron 44.10.2가 Windows 창·파일 대화상자·앱 IPC·AIS WebContentsView를 제공한다. JavaScript·HTML/CSS로 화면을 구성하고 Lucide 아이콘과 Pretendard 글꼴을 쓴다.' },
+      { area: '선박·양적하 계산', tech: 'TypeScript, Node.js', how: 'TypeScript 5.9.3으로 EDI/ASC/DEF 파서, 선박 정의, 플랜 매칭·작업량·산출 엔진을 작성했다. 순수 코어와 Node 작업공간·서비스·CLI 계층으로 나뉜다.' },
+      { area: 'PDF·도면·OCR', tech: 'PDF.js, Tesseract.js, WebAssembly, Canvas', how: 'pdfjs-dist로 PDF 글자층과 도면 선분을 읽고 페이지를 그린다. Tesseract.js의 내장 영문·OCR-B 모델로 스캔 증서, 탱크 번호, 여권 MRZ 등을 판독한다. OCR 후보는 원본과 대조한다.' },
+      { area: '2D 도면·CAD·3D', tech: 'SVG, DXF, Three.js, WebGL, AutoCAD Core Console', how: '프로그램에서 평면·측면·해치·베이와 CAD 도면을 생성한다. Three.js 0.187.0으로 선체·상부 구조·컨테이너·탱크와 액면을 렌더링한다. DXF 재개방 검증에 AutoCAD Core Console을 사용한다.' },
+      { area: 'Excel·PDF·HWP 양식', tech: 'fflate, PDF-Lib, @pdf-lib/fontkit, cfb, i18n-iso-countries, PowerShell, C#', how: 'Node 판독기로 XLSX·XLS/BIFF8·CSV를 읽고 ZIP/XML 양식을 채운다. PDF-Lib과 fontkit으로 PDF를 출력한다. cfb 및 PowerShell/C#의 Windows 구조적 저장소 도구로 HWP 양식을 처리하고 국가 코드 라이브러리로 국적 표기를 맞춘다.' },
+      { area: '자료 추출·교차검증', tech: 'Python, PyMuPDF, openpyxl, Pillow, ezdxf', how: 'Python은 개발·자료 처리 도구로 사용했다. PyMuPDF로 도면·써티·PSC PDF를 추출하고 검증하며 openpyxl로 Excel을 대조·생성한다. Pillow는 GEO ENERGY 스캔 확대·확인, ezdxf는 DXF 검증에 썼다.' },
+      { area: '저장과 계정 연동', tech: 'JSON, SHA-256, gzip, GitHub API, GitHub CLI', how: '파일 기반 작업공간의 정의·플랜·원본 및 기록을 버전 관리한다. GitHub CLI 로그인과 비공개 저장소의 GitHub API로 스냅샷과 내용 지문으로 식별한 원본을 동기화한다.' },
+      { area: '빌드·설치·업데이트', tech: 'npm, tsc, esbuild, electron-builder, NSIS, electron-updater, GitHub Releases, GitHub Actions', how: 'tsc와 esbuild로 컴파일·번들링하고 electron-builder와 NSIS로 Windows x64 설치 파일을 만든다. electron-updater는 공개 릴리스의 latest.yml과 설치 파일을 사용한다. GitHub Actions가 검증한 고정 설치 링크도 갱신한다.' },
+      { area: '테스트·개발 협업', tech: 'node:test, Playwright, Git, PowerShell, Codex, Claude', how: '파서·계산·동기화는 node:test, 설치본·원본 열기·3D·화면 조작은 Playwright로 검증한다. Codex와 Claude가 설계·구현·검수를 나눴고 Git 브랜치와 작업 인계 문서로 변경을 기록했다.' }
+    ],
+    issues: [
+      { type:'이슈', title:'실선 계산에 필요한 본선 자료', desc:'도식 3D, 탱크·장비·증서 정보까지 등록했다. 선박별 복원성·종강도 검증에는 승인 자료가 필요하다.' },
+      { type:'이슈', title:'PSC 화면 적용 범위', desc:'대표선 한 척의 구역별 점검 참고 화면이 구현됐다. 선박별 검사 이력과 전체 점검표는 구현 범위에 추가할 단계다.' }
+    ],
+    milestones: [
+      { date:'2026-12-04', title:'0.15.4 배포 · 선박 외형 3D와 GEO ENERGY 자료', desc:'GA·명세표·실선 사진을 기반으로 선체와 선수 선교·시추탑 외형을 만들었다. 탱크·추가 증서 및 항해 장비를 증서 부속서와 대조해 비공개 작업공간에 등록했다.', isCore:true },
+      { date:'2026-12-02', title:'0.15.3 · Ship Technical의 PSC 구역 보기', desc:'한국선급 보고서를 바탕으로 대표선의 브리지·구명설비·기관실·화물창 주변을 연결했다.' },
+      { date:'2026-11-30', title:'AIS Ship Tracker · 전체 선단 화면 연결', desc:'온라인 선박 추적 화면을 VesselCore 시작 화면에 통합했다.' },
+      { date:'2026-11-18', title:'CSP 코어와 Windows 단독 앱 시작', desc:'EDI/ASC/DEF 판독, Vessel Define, 적재 기록, 도면·CLI를 구현했다.' }
+    ]
   }
 ];
 /* ▲▲▲  데이터 끝  ▲▲▲ */
