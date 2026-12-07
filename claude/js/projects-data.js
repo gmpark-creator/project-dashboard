@@ -1036,12 +1036,13 @@ const PROJECTS = [
     platform: 'Windows x64 데스크탑 앱',
     status: 'in-progress',
     start: '2026-11-18',
-    latest: '2026-12-04',
+    latest: '2026-12-07',
     link: 'https://gmpark-creator.github.io/vesselcore-releases/',
-    summary: 'VesselCore 0.15.4를 Windows 설치본과 자동 업데이트 채널로 배포했다. CSP, Port Formalities, Ship Technical, AIS Ship Tracker의 네 작업 화면을 제공한다.',
+    summary: 'VesselCore 0.18.0을 Windows 설치본과 자동 업데이트 채널로 배포했다. CSP, Port Formalities, Ship Technical, AIS Ship Tracker의 네 작업 화면을 제공하며, CSP 적재 플랜에서 선수·선미 흘수를 예측한다.',
     method: '자료 건수는 2026-12-04 노트북 실사용 작업공간의 스냅샷이다. 시험용 자료는 집계에서 제외했다. 업무 원본과 인원 기록은 로컬 및 비공개 작업공간에서 관리한다.',
     inventory: [
       { area: 'CSP · 선박 정의와 플랜', detail: '선박 정의 3척·개정 7건(활성 1건), 저장 플랜 3건(CLL 기반 2건, BAPLIE 1.5 입력 스냅샷 1건). 선박 제원·베이/열/단·20′/40′ 슬롯·해치·거주구·스택 중량·적재 규칙과 개정 이력을 관리한다.' },
+      { area: 'CSP · 흘수 예측', detail: '적재 플랜의 컨테이너 무게(VGM)와 bay LCG에 평형수(탱크별 %)·연료유·경유·윤활유·청수·상수를 더해 선수·선미 흘수, 트림, 배수량과 대략 범위를 계산한다. 본선 정수력표가 없으면 LBP·폭·설계 흘수·DWT로 근사하고, 실측 흘수로 경하중량과 무게 중심을 보정한다. 선택하면 GSP·통합 적재도에 예상 흘수를 표시한다. YUAN RUI JI YUN 051E 부산 290개 플랜으로 확인했다.' },
       { area: 'CSP · 입력과 출력', detail: 'BAPLIE EDI, CASP ASC·DEF, 일반배치도·STOWAGE/Bay Plan PDF·스캔, CLL Excel/CSV, 스택 중량표와 선박 사양을 읽는다. GSP·베이플랜·해치도·화물 목록과 SVG·PNG·PDF·DXF·CSV·JSON, 근거가 있는 EDI/ASC 교환 파일을 생성한다. 작업공간에서 CSP 원본·첨부 블롭 17개를 확인했다.' },
       { area: 'Ship Technical · 선박·도면', detail: '선박 6척, 도면 대장 25건. 일반배치도 6, 컨테이너 배치도 4, 용적도 4, 탱크 용량표 3, 선박 자료표 7, 기타 자료 1건이다. 도면·증서 대장이 참조하는 작업공간의 고유 보관 파일은 67개다.' },
       { area: 'Ship Technical · 증서·치수', detail: '증서·공식 확인서 등 대장 43건과 참고자료 5건. 등록·톤수·선급·안전구조/설비/무선·만재흘수선·ISM/ISPS·MLC·환경·위생·최소안전승무·장비 자료를 관리한다. 치수표에 주요 제원 16개와 장비·용량·문서 근거 등 추가 항목 70개를 기록했다.' },
@@ -1068,6 +1069,7 @@ const PROJECTS = [
       { type:'이슈', title:'PSC 화면 적용 범위', desc:'대표선 한 척의 구역별 점검 참고 화면이 구현됐다. 선박별 검사 이력과 전체 점검표는 구현 범위에 추가할 단계다.' }
     ],
     milestones: [
+      { date:'2026-12-07', title:'0.18.0 · CSP 흘수 예측(선수·선미)', desc:'적재 플랜에 흘수 예측 탭을 추가했다. 화물·평형수·연료·청수·상수로 선수·선미 흘수와 트림을 계산하고, 실측 흘수 보정과 GSP 표기를 지원한다. 자료는 PC 간 동기화된다.', isCore:true },
       { date:'2026-12-04', title:'0.15.4 배포 · 선박 외형 3D와 GEO ENERGY 자료', desc:'GA·명세표·실선 사진을 기반으로 선체와 선수 선교·시추탑 외형을 만들었다. 탱크·추가 증서 및 항해 장비를 증서 부속서와 대조해 비공개 작업공간에 등록했다.', isCore:true },
       { date:'2026-12-02', title:'0.15.3 · Ship Technical의 PSC 구역 보기', desc:'한국선급 보고서를 바탕으로 대표선의 브리지·구명설비·기관실·화물창 주변을 연결했다.' },
       { date:'2026-11-30', title:'AIS Ship Tracker · 전체 선단 화면 연결', desc:'온라인 선박 추적 화면을 VesselCore 시작 화면에 통합했다.' },
