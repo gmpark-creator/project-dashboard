@@ -18,7 +18,7 @@ const PROJECTS = [
     preview: { type:'embed', items:[
       { url:'https://ais.vercel.co.kr/ops-main',       label:'ops-main — PEL · MAGE · OCEAN ACE' },
       { url:'https://ais.vercel.co.kr/kyowa-line-ops', label:'kyowa-line-ops — KYOWA LINE' },
-      { url:'https://www.vercel.co.kr/all-fleets',     label:'all-fleets — 일반 21척 + 교와 8척 통합 (11-17 PR #16)' }
+      { url:'https://www.vercel.co.kr/all-fleets',     label:'all-fleets — 일반·교와 전체 선단 통합 (11-17 PR #16)' }
     ]},
     summary: '관리 대상 선단의 선박들을 지도 위에 실시간으로 추적·표시하는 웹 앱.\n'
            + '운영 노선에 따라 두 가지 버전으로 배포돼 있다.',
@@ -44,7 +44,8 @@ const PROJECTS = [
       { type:'완료', title:'2개 노선 버전 Vercel 배포', desc:'ops-main / kyowa-line-ops 두 버전을 웹에 배포해 운영 중.' },
       { type:'이슈', title:'위치 데이터 소스 정식화 검토', desc:'추후 정식 서비스로 다듬을 경우 합법적 AIS 데이터 API 연동을 함께 검토 예정.' },
       { type:'완료', title:'협업 권한 확보 — gmpark 브랜치 작업 가능 (2026-06-05)', desc:'형(clavef)이 ship-ais-tracker 브랜치/배포 구조를 정비 — 박사(gmpark-creator)에게 WRITE 권한 + gmpark 전용 브랜치 부여. gmpark에 push하면 ais.vercel.co.kr에 자동 미리보기(public), railway-poller 백엔드도 gmpark-preview Railway 환경에 자동 재배포. main=production은 보호(직접 push 차단, PR→형 승인·CODEOWNERS 머지)라 실서비스와 완전 격리. 이제 막힘없이 수정 작업 가능 — 로컬 클론 ../ship-ais-tracker, gmpark 브랜치 셋업 완료.' },
-      { type:'완료', title:'GREAT WENWU 추가(PR #15) · 일반·교와 통합 화면(PR #16) 운영 반영 (2026-11-17 병합)', desc:'OCEAN ACE 선단에 GREAT WENWU 추가. 일반 21척과 교와 8척의 전체 AIS 캐시를 한 지도에서 보는 통합 화면 all-fleets 신설. 11-26 통합·일반·교와 세 운영 주소 HTTP 200 확인(ais.vercel.co.kr은 www.vercel.co.kr로 연결).' }
+      { type:'완료', title:'GREAT WENWU 추가(PR #15) · 일반·교와 통합 화면(PR #16) 운영 반영 (2026-11-17 병합)', desc:'OCEAN ACE 선단에 GREAT WENWU 추가. 일반 21척과 교와 8척의 전체 AIS 캐시를 한 지도에서 보는 통합 화면 all-fleets 신설. 11-26 통합·일반·교와 세 운영 주소 HTTP 200 확인(ais.vercel.co.kr은 www.vercel.co.kr로 연결).' },
+      { type:'예정', title:'GEO ENERGY → OCEAN ACE · HIDDEN GEM → 새 선주사 PRINCIPIA 추가 (PR #19, Matt 승인 대기)', desc:'2026-12-09 clavef/ais PR #19. GEO ENERGY(파나마, IMO 9297797, MMSI 352006936)를 OCEAN ACE에 추가. HIDDEN GEM(몰타, IMO 9445150, MMSI 215700000)은 선주사 Société d’Exploitation du Principia SA로 PRINCIPIA 분류를 새로 만들어 추가. 일반 24척 + 교와 8척 = 32척. 병합·배포되면 VesselCore의 AIS Ship Tracker(all-fleets 화면)에도 그대로 보인다.' },
     ],
     milestones: [
       { date:'2025-09-15', title:'프로젝트 시작', desc:'선단 선박 목록·데이터 구조 정의' },
