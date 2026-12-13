@@ -1082,6 +1082,34 @@ const PROJECTS = [
       { date:'2026-11-30', title:'AIS Ship Tracker · 전체 선단 화면 연결', desc:'온라인 선박 추적 화면을 VesselCore 시작 화면에 통합했다.' },
       { date:'2026-11-18', title:'CSP 코어와 Windows 단독 앱 시작', desc:'EDI/ASC/DEF 판독, Vessel Define, 적재 기록, 도면·CLI를 구현했다.' }
     ]
+  },
+  {
+    id: 'dream-architect',
+    no: 18,
+    name: '꿈 공간 설계 게임',
+    subtitle: '제작 중 · 꿈속에서 공간을 짓고, 휘고, 접고, 뒤집는 3D 게임',
+    icon: 'box',
+    platform: 'PC 브라우저 · 실시간 3D',
+    status: 'in-progress',
+    start: '2026-12-13',
+    latest: '2026-12-13',
+    link: '../previews/dream-architect/',
+    summary: '기획을 정리하고 첫 3D 조작 데모를 만들었다. 캐릭터를 직접 움직이며 발판을 연결하고, 올라탄 교량을 접고, 통로를 휘어 그 위를 걸을 수 있다. 중력 방에서는 벽과 천장을 바닥으로 삼는다. 콘크리트 건축과 석고·목재 모형 두 미술 방향을 같은 장면에서 전환해 비교할 수 있다.',
+    method: 'WASD로 이동하고 마우스 드래그로 시점을 바꾼다. B는 발판, F는 교량, C는 곡선 통로, G는 중력 방, 1·2는 미술 방향 전환이다.',
+    stack: ['Three.js', 'JavaScript', 'WebGL', 'esbuild'],
+    preview: {
+      type: 'embed',
+      height: 590,
+      items: [{ url: '../previews/dream-architect/', label: '실시간 3D 설계 놀이터 · 마우스와 키보드' }]
+    },
+    issues: [
+      { type:'예정', title:'기록관 방어 임무', desc:'준비 단계의 건축에 동료, 투사체 추격, 단서 회수와 탈출 조건을 결합한다.' },
+      { type:'예정', title:'환경과 캐릭터 제작', desc:'게임 카메라에서 공간 변형이 읽히는지 확인하며 환경 디테일과 이동 애니메이션을 발전시킨다.' }
+    ],
+    milestones: [
+      { date:'2026-12-13', title:'M1 · 3D 조작 데모', desc:'발판 통과, 교량 탑승과 상층 이동, 곡선 통로 완주, 벽·천장 중력 전환을 자동 검증했다.', isCore:true },
+      { date:'2026-12-13', title:'설계 v0.3 · 미술 방향 비교', desc:'설계 토의와 여섯 장의 환경 시안으로 핵심 조작과 첫 기록관 임무를 정리했다.' }
+    ]
   }
 ];
 /* ▲▲▲  데이터 끝  ▲▲▲ */
