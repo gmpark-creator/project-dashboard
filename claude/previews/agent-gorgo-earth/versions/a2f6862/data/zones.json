@@ -1,0 +1,260 @@
+[
+  {
+    "id": "skybiz",
+    "name": "센텀스카이비즈 35층",
+    "place": "skybiz",
+    "docTypes": [
+      "인보이스",
+      "일반 서류",
+      "기타",
+      "수입신고",
+      "수출신고",
+      "반입·반출",
+      "자료"
+    ],
+    "aliases": [
+      "centum",
+      "customs",
+      "intergis-7",
+      "hrdk-busan"
+    ]
+  },
+  {
+    "id": "imm-jungang",
+    "name": "출입국외국인청 · 중앙동",
+    "place": "imm-jungang",
+    "docTypes": [
+      "선원명부",
+      "선원명부 양식",
+      "EDI 정정",
+      "기타"
+    ],
+    "aliases": [
+      "jungang"
+    ]
+  },
+  {
+    "id": "imm-gamcheon",
+    "name": "출입국외국인청 · 감천",
+    "place": "imm-gamcheon",
+    "docTypes": [
+      "선원명부",
+      "선원명부 양식",
+      "EDI 정정",
+      "기타"
+    ],
+    "aliases": [
+      "gamcheon"
+    ]
+  },
+  {
+    "id": "bpa",
+    "name": "부산항만공사",
+    "place": "bpa",
+    "docTypes": [
+      "항만 이용",
+      "기타"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "mof-busan",
+    "name": "부산지방해양수산청",
+    "place": "mof-busan",
+    "docTypes": [
+      "선박 입출항",
+      "기타"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "quarantine",
+    "name": "국립부산검역소",
+    "place": "quarantine",
+    "docTypes": [
+      "검역",
+      "선박 위생",
+      "기타"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "newport-cfs",
+    "name": "신항 CFS 단지",
+    "place": "newport-cfs",
+    "docTypes": [
+      "반입·반출",
+      "창고",
+      "기타"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "jindo-wind",
+    "name": "진도 해상풍력단지 · COENS + EOLOS",
+    "place": "jindo",
+    "docTypes": [
+      "프로젝트 자료",
+      "도면·설계",
+      "보고서",
+      "계약·행정",
+      "사진",
+      "기타"
+    ],
+    "map": "korea"
+  },
+  {
+    "id": "cheomseongdae",
+    "name": "경주 첨성대",
+    "place": "cheomseongdae",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "cheongwadae",
+    "name": "서울 청와대",
+    "place": "cheongwadae",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "icheon-semi",
+    "name": "이천 반도체 단지",
+    "place": "icheon-semi",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "asan-display",
+    "name": "아산 탕정 디스플레이 단지",
+    "place": "asan-display",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "pohang-steel",
+    "name": "포항제철소",
+    "place": "pohang-steel",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "ulsan-battery",
+    "name": "울산 2차전지 공장 단지",
+    "place": "ulsan-battery",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "kori-nuclear",
+    "name": "고리원자력본부",
+    "place": "kori-nuclear",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "sajik",
+    "name": "사직 종합운동장",
+    "place": "sajik",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "asiad",
+    "name": "부산아시아드주경기장",
+    "place": "asiad",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "bifc",
+    "name": "부산국제금융센터(BIFC)",
+    "place": "bifc",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "cinema-center",
+    "name": "영화의전당",
+    "place": "cinema-center",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "concert-hall",
+    "name": "부산콘서트홀",
+    "place": "concert-hall",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "snc-logix",
+    "name": "SNC LOGIX",
+    "place": "snc-logix",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "haeundae-library",
+    "name": "해운대도서관",
+    "place": "haeundae-library",
+    "docTypes": [
+      "소설",
+      "독서 메모",
+      "기타"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "centum-school",
+    "name": "센텀초중고",
+    "place": "centum-school",
+    "docTypes": [
+      "자료",
+      "기타"
+    ],
+    "aliases": [
+      "busan-science",
+      "pnu"
+    ]
+  }
+]

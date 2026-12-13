@@ -1,0 +1,58 @@
+/* The world uses the same ivory/sage controls and matte miniature palette as Korea/Busan. */
+body.globe-view {background:#030810;color:#e9eddf}
+.globe-view #scene {background:radial-gradient(ellipse at 48% 42%,#0a1626,#010408 80%)}
+.globe-view #scene canvas {cursor:grab}
+.globe-view #scene canvas:active {cursor:grabbing}
+.globe-view #ai-open,.globe-view #speed-mode,.globe-view #places-open,.globe-view #map-switch,.globe-view #update-open,.globe-view #busan-switch,.globe-view #ships-open {background:#fffdf0ee!important;color:#355749!important;border:1px solid #d9d2bd!important;box-shadow:0 3px 12px #0002;border-radius:18px!important}
+.globe-view .map-label.pin.number-pin {width:25px!important;height:25px!important;min-width:25px;border:1px solid #eee8d4;background:#3d6152;color:#fffdf0;font-weight:600;font-size:10px!important;box-shadow:0 2px 7px #0005}
+.globe-view .map-label.pin.landmark-pin.number-pin {transform:translate(-50%,-50%);opacity:1}
+.globe-view .map-label.pin.number-pin:hover,.globe-view .map-label.pin.number-pin.selected {background:#9e7054!important;color:#fffdf0;box-shadow:0 0 0 3px #d0bd932b,0 2px 8px #0005}
+.globe-view #mobile-pad {display:none}
+.globe-heading {position:absolute;left:32px;bottom:110px;pointer-events:none;z-index:2;text-shadow:0 2px 12px #0008}
+.globe-heading small {display:block;color:#a7b5a6;font:500 10px/1.5 system-ui;letter-spacing:.22em}
+.globe-heading h1 {font-size:30px;font-weight:500;letter-spacing:-.04em;margin:10px 0 8px;color:#eff1e5}
+.globe-heading p {font-size:11px;line-height:1.8;color:#a9b7a7;margin:0}
+.globe-heading output {display:block;margin-top:18px;font:11px/1.5 ui-monospace,Consolas,monospace;color:#bdc7b8;letter-spacing:.06em}
+.globe-navigation {position:absolute;right:28px;bottom:48px;z-index:14;display:grid;gap:8px}
+.globe-navigation button {width:42px;height:42px;border:1px solid #d9d2bd;border-radius:50%;background:#fffdf0eb;color:#345849;font-size:21px;box-shadow:0 3px 12px #0003}
+.globe-navigation button:first-child {font:600 12px system-ui}.globe-navigation button:last-child {font-size:18px}
+.globe-navigation button:hover {background:#e7eddc}
+.globe-view .attribution {background:#f5f0dfde;color:#536c5c;font-size:9px;padding:4px 8px;border-radius:4px}
+.globe-view .globe-info {background:#fffdf0;color:#365749;border:1px solid #d9d2bd;bottom:66px;max-height:calc(100vh - 150px);overflow-y:auto;overflow-wrap:anywhere}
+.globe-info .ship-speed{margin-bottom:4px}.globe-info .ship-destination{margin-top:0;line-height:1.5}
+.globe-view .globe-ship:active{transform:translate(-50%,-50%)}
+.globe-view .globe-ship.selected{z-index:3;outline:1px solid #efe1a4;outline-offset:1px;border-radius:50%}
+.globe-info button+button{margin-left:8px}
+.globe-view .globe-info button {background:#3d6152;color:#fffdf0}
+.globe-view #toast {background:#fffdf0f0;color:#355749;border:1px solid #d9d2bd;box-shadow:0 3px 15px #0003}
+.globe-view #place-nav .pn-group {background:#fffdf0ed;border-color:#d9d2bd}
+.globe-view #place-nav .pn-head,.globe-view #place-nav .pn-item {color:#355749}
+.globe-view #place-nav .pn-head small {color:#7a8a77}.globe-view #place-nav .pn-arrow {color:#b18060}
+.globe-view #place-nav .pn-head:hover,.globe-view #place-nav .pn-item:hover {background:#e5ebda}
+.globe-view #place-nav .pn-item b {background:#3d6152;color:#fffdf0}
+.globe-view #place-nav .pn-item:not(.here) b {background:#c8cdbd;color:#627160}
+.globe-view #place-nav .pn-home {background:#fffdf0ed;color:#355749;border:1px solid #d9d2bd}
+.globe-flight {position:absolute;left:50%;bottom:42px;transform:translateX(-50%);width:min(380px,calc(100vw - 150px));box-sizing:border-box;padding:16px 20px 14px;border:1px solid #d9d2bd;border-radius:12px;background:#fffdf0f2;box-shadow:0 7px 26px #0004;z-index:14;pointer-events:none;color:#355749}
+.globe-flight[hidden] {display:none}
+.globe-flight-caption {display:flex;align-items:center;gap:9px;color:#6b7f6c}
+.globe-flight-caption>span {font-size:20px;color:#4d6a5b}
+.globe-flight-caption small {font:500 9px system-ui;letter-spacing:.16em}
+.globe-flight-caption output {margin-left:auto;font:11px ui-monospace,Consolas,monospace;color:#64785f}
+.globe-flight-destination {display:flex;align-items:center;gap:14px;margin:12px 0 15px;font:500 16px system-ui;letter-spacing:.025em}
+.globe-flight-destination span,.globe-flight-destination strong {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;font-weight:500}
+.globe-flight-destination span {color:#6d7c69;font-size:13px;flex:1}.globe-flight-destination strong {flex:1.4}
+.globe-flight-destination b {font-size:17px;font-weight:400;color:#9c795b}
+.globe-flight-track {height:2px;background:#d8dece;border-radius:2px;overflow:hidden}
+.globe-flight-track i {display:block;height:100%;width:0;background:#6e8972}
+.globe-flight p {font-size:11px;line-height:1.6;color:#70816f;margin:9px 0 0}
+.globe-flying .globe-heading {opacity:.55}
+@media(max-width:700px){
+ .globe-flight {left:20px;transform:none;bottom:74px;width:calc(100vw - 92px);padding:14px 16px;border-radius:12px}
+ .globe-flight-destination {font-size:14px;gap:10px;margin:9px 0 13px}.globe-flight-destination span {font-size:11px}
+ .globe-flying .globe-heading {opacity:0}.globe-flying #place-nav .pn-list {display:none}
+ .globe-heading {left:20px;bottom:100px}.globe-heading h1 {font-size:24px;margin:7px 0 5px}
+ .globe-heading small {font-size:9px}.globe-heading p {font-size:10px}.globe-heading output {font-size:10px;margin-top:10px}
+ .globe-navigation {right:18px;bottom:46px;gap:7px}.globe-navigation button {width:38px;height:38px}
+ .globe-view .attribution {font-size:8px;max-width:calc(100vw - 24px)}
+ .globe-view #ships-open {left:20px!important;bottom:42px!important}.globe-view .globe-info {left:20px;right:70px;max-width:none}
+}

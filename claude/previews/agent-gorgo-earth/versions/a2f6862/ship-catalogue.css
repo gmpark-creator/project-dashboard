@@ -1,0 +1,12 @@
+dialog.ships-dlg{box-sizing:border-box;border:1px solid #d8d5c5;border-radius:18px;padding:0;width:min(760px,calc(100vw - 24px));max-width:calc(100vw - 24px);max-height:86vh;background:#fffdf6;color:#304c41;box-shadow:0 20px 60px #23443840}
+.ships-dlg::backdrop{background:#173c395e}
+.ships-dlg .ships-in{box-sizing:border-box;padding:22px;display:flex;flex-direction:column;gap:12px;max-height:84vh;min-height:0}
+.ships-dlg header{display:flex;align-items:center;gap:12px;justify-content:space-between}.ships-dlg h3{margin:0;font-size:19px}.ships-dlg .sub{margin:0;font-size:12px;line-height:1.6;color:#65786c}
+.ships-dlg .ships-list{overflow:auto;overscroll-behavior:contain;border:1px solid #dddccc;border-radius:10px;list-style:none;padding:0;margin:0;min-height:0}
+.ships-dlg .ships-list .fleet{position:sticky;top:0;background:#edf0e5;padding:9px 13px;font-size:13px;font-weight:800;z-index:1}
+.ships-dlg .ships-list .row{display:flex;align-items:center;gap:12px;padding:12px 13px;border-bottom:1px solid #eceadd;font-size:13px}
+.ships-dlg .ship-who{flex:1;min-width:0}.ships-dlg .ship-who b{display:block;overflow-wrap:anywhere}.ships-dlg .ship-who small{display:block;white-space:normal;overflow-wrap:anywhere;line-height:1.5;margin-top:3px;color:#64796d}.ships-dlg .ship-who .ship-status{color:#496257}
+.ships-dlg .ship-who .ship-destination{margin-top:2px;color:#4c6859}
+.ship-row-actions{display:flex;flex-direction:column;gap:6px;flex:none}.ships-dlg .ship-board{background:#315548;color:#fffef4;border-color:#315548}
+.ships-dlg button{flex:none;border:1px solid #cbd4c5;background:#fffefa;color:#315548;border-radius:9px;padding:8px 11px;font:700 12px 'Noto Sans KR','Malgun Gothic',sans-serif;cursor:pointer;white-space:nowrap}.ships-dlg button:disabled{opacity:.5;cursor:default}.ships-dlg button:focus-visible{outline:3px solid #a2824d;outline-offset:2px}
+@media(max-width:520px){.ships-dlg .ships-in{padding:14px;gap:9px}.ships-dlg h3{font-size:16px}.ships-dlg .ships-list .row{padding:11px 9px;gap:7px;align-items:flex-start}.ships-dlg .ship-who small{font-size:10px}.ships-dlg .row button{font-size:10px;padding:7px}}

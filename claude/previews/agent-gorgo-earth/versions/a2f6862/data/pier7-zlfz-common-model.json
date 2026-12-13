@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "status": "runtime_data_from_design_spec",
+  "ownerDecisionDate": "2026-11-12",
+  "modelId": "zlfz-common-v1",
+  "scope": "One common vessel exterior for vessel instances in the Pier 7 detailed scene, including HAI RUN SHENG DA, KYOWA ROSE and ZHONG LING FA ZHAN.",
+  "units": "metres",
+  "modelAxes": {
+    "forward": "+Z",
+    "starboard": "+X",
+    "up": "+Y",
+    "verticalDatum": "keel",
+    "longitudinalOrigin": "midpoint_of_LOA"
+  },
+  "dimensions": {
+    "lengthOverallM": 156.3,
+    "lengthBetweenPerpendicularsM": 149.8,
+    "breadthMouldedM": 27.3,
+    "depthMouldedM": 13.8,
+    "summerDraftM": 10.1,
+    "highestRadarMastAboveKeelM": 41.3,
+    "source": "V01"
+  },
+  "defaultVisualPose": {
+    "draftM": 10.1,
+    "waterlineWorldY": 0,
+    "modelRootWorldY": -10.1,
+    "nominalMouldedDeckAboveWaterM": 3.7,
+    "highestMastAboveWaterM": 31.2,
+    "provenance": "Derived from V01 under level trim; visual default, not observed live draft."
+  },
+  "templateVesselIdentity": {
+    "name": "ZHONG LING FA ZHAN",
+    "imo": "1183366",
+    "mmsi": "339301980",
+    "callsign": "6YYE9",
+    "flag": "JAMAICA",
+    "portOfRegistry": "MONTEGO BAY",
+    "source": "V01"
+  },
+  "capacity": {
+    "totalTEU": 1510,
+    "holdTEU": 688,
+    "deckTEU": 822,
+    "reeferSocketsOnDeck": 50,
+    "source": "V01",
+    "note": "Static template capacity, not live container count or another vessel's particulars."
+  },
+  "hullType": "double_skin_double_bottom",
+  "propulsion": {
+    "propellerCount": 1,
+    "rotation": "right_hand",
+    "bowThruster": false,
+    "source": "V01"
+  },
+  "hatchZonesBowToStern": [
+    {
+      "id": "hatch-zone-01",
+      "holdGroup": 1,
+      "bays": [
+        1,
+        3
+      ],
+      "lengthM": 12.64,
+      "widthM": 17.78
+    },
+    {
+      "id": "hatch-zone-02",
+      "holdGroup": 1,
+      "bays": [
+        5,
+        7
+      ],
+      "lengthM": 12.64,
+      "widthM": 22.98
+    },
+    {
+      "id": "hatch-zone-03",
+      "holdGroup": 2,
+      "bays": [
+        9,
+        11
+      ],
+      "lengthM": 12.64,
+      "widthM": 22.98
+    },
+    {
+      "id": "hatch-zone-04",
+      "holdGroup": 2,
+      "bays": [
+        13,
+        15
+      ],
+      "lengthM": 12.64,
+      "widthM": 22.98
+    },
+    {
+      "id": "hatch-zone-05",
+      "holdGroup": 3,
+      "bays": [
+        17,
+        19
+      ],
+      "lengthM": 12.64,
+      "widthM": 22.98
+    },
+    {
+      "id": "hatch-zone-06",
+      "holdGroup": 3,
+      "bays": [
+        21,
+        23
+      ],
+      "lengthM": 12.64,
+      "widthM": 22.98
+    },
+    {
+      "id": "hatch-zone-07",
+      "holdGroup": 4,
+      "bays": [
+        25,
+        27
+      ],
+      "lengthM": 12.64,
+      "widthM": 22.98
+    },
+    {
+      "id": "hatch-zone-08",
+      "holdGroup": 4,
+      "bays": [
+        29,
+        31
+      ],
+      "lengthM": 13.04,
+      "widthM": 22.98
+    }
+  ],
+  "hatchZoneNotes": {
+    "dimensionSource": "V01",
+    "bayMappingSource": [
+      "V05",
+      "V06"
+    ],
+    "sumOfZoneLengthsM": 101.52,
+    "isPhysicalCoverPanelCount": false,
+    "longitudinalCentresAndGaps": "Trace V03/V04 with LOA/LBP calibration; not yet fixed."
+  },
+  "aftDeckBays": [
+    33,
+    35
+  ],
+  "containerDimensionsFromV03M": {
+    "20ft": [
+      6.058,
+      2.438,
+      2.591
+    ],
+    "40ft": [
+      12.192,
+      2.438,
+      2.591
+    ],
+    "order": "length_width_height"
+  },
+  "perInstanceData": [
+    "actual_name",
+    "actual_imo",
+    "actual_mmsi",
+    "actual_callsign_if_known",
+    "actual_flag_if_known",
+    "actual_registry_port_if_known",
+    "AIS_position",
+    "AIS_heading_course",
+    "AIS_freshness",
+    "visual_loading_preset",
+    "scene_berth_observation"
+  ],
+  "rules": [
+    "All relevant Pier 7 vessel instances reference one common model at the same baseline dimensions.",
+    "Do not copy template identity or static capacity into another vessel's AIS information.",
+    "Unknown inscription values remain absent instead of using ZLFZ identity.",
+    "V02 zero counts and NaN stability fields are unfilled plan values, not current loading observations.",
+    "V03 sheets show alternative loading conditions and must not be combined into one load.",
+    "41.3m is measured from keel, not from waterline.",
+    "Shore GOTTWALD cranes are not part of the ship model.",
+    "No additional vessel-specific research or models are required for this design scope."
+  ],
+  "runtimeNote": "설계 문서 internal/designs/2026-11-12-pier7/zlfz_common_model_spec.json 에서 복사한 치수 자료. 해치·창 중심 위치와 간격은 V03/V04 트레이싱 전의 잠정 배치입니다."
+}

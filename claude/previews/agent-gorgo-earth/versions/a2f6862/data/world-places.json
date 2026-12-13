@@ -1,0 +1,35 @@
+{
+ "_note": "AGENT-GORGO-46 (박사 2026-11-06) 세계 지도 핀은 대한민국(들어가기)+거래처 8곳만. company=연계 회사, role=지사 구분(영어).",
+ "places": [
+  { "id": "korea", "name": "REPUBLIC OF KOREA (ENTER)", "lon": 127.8, "lat": 36.3, "region": "대한민국", "enter": "korea", "major": true },
+  { "id": "moscow", "name": "MOSCOW", "lon": 37.62, "lat": 55.76, "region": "러시아", "company": "PANDA EXPRESS LINE", "role": "HEAD OFFICE", "major": true },
+  { "id": "vladivostok", "name": "VLADIVOSTOK", "lon": 131.89, "lat": 43.12, "region": "러시아 · 극동 항만", "company": "PANDA EXPRESS LINE", "role": "운항 지사", "major": true },
+  { "id": "london", "name": "LONDON", "lon": -0.12, "lat": 51.51, "region": "영국", "company": "IMCA", "major": true },
+  { "id": "papendrecht", "name": "PAPENDRECHT", "lon": 4.69, "lat": 51.83, "region": "네덜란드", "company": "BOSKALIS", "major": true },
+  { "id": "murmansk", "name": "MURMANSK", "lon": 33.08, "lat": 68.97, "region": "러시아 · 북극해 항만", "company": "MARINE ARCTIC GEOLOGICAL EXPEDITION", "major": true },
+  { "id": "shanghai", "name": "SHANGHAI", "lon": 121.47, "lat": 31.23, "region": "중국 · 세계 최대 컨테이너항", "company": "LOGOPER ASIA", "major": true },
+  { "id": "tokyo", "name": "TOKYO", "lon": 139.69, "lat": 35.69, "region": "일본", "company": "MOL", "major": true },
+  { "id": "barcelona", "name": "BARCELONA", "lon": 2.17, "lat": 41.39, "region": "스페인", "company": "EOLOS", "major": true }
+ ],
+ "oceans": [
+  { "name": "태평양", "lon": -150, "lat": 5 },
+  { "name": "태평양", "lon": 165, "lat": 0 },
+  { "name": "대서양", "lon": -35, "lat": 20 },
+  { "name": "인도양", "lon": 80, "lat": -22 },
+  { "name": "북극해", "lon": 0, "lat": 82 },
+  { "name": "남극해", "lon": 20, "lat": -66 },
+  { "name": "동해", "lon": 133, "lat": 40 },
+  { "name": "동중국해", "lon": 125, "lat": 28 },
+  { "name": "남중국해", "lon": 114, "lat": 14 },
+  { "name": "지중해", "lon": 17, "lat": 35 },
+  { "name": "카리브해", "lon": -73, "lat": 15 }
+ ],
+ "continents": [
+  { "name": "아시아", "lon": 90, "lat": 48 },
+  { "name": "유럽", "lon": 18, "lat": 52 },
+  { "name": "아프리카", "lon": 20, "lat": 5 },
+  { "name": "북아메리카", "lon": -100, "lat": 45 },
+  { "name": "남아메리카", "lon": -60, "lat": -12 },
+  { "name": "오세아니아", "lon": 134, "lat": -25 },
+  { "name": "남극", "lon": 0, "lat": -78 }
+ ] }

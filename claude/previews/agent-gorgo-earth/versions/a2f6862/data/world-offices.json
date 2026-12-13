@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "offices": {
+    "moscow": {
+      "city": "모스크바", "country": "러시아", "locality": "MOSCOW · RUSSIA",
+      "room": "크렘린 궁전 접견홀", "theme": "moscow",
+      "description": "크렘린 궁전에서 착안한 높은 아치창과 아이보리 열주, 금빛 몰딩과 샹들리에, 붉은 러그를 갖춘 접견홀입니다.",
+      "npc": {"name": "Dmitri Volkov", "localName": "드미트리 볼코프", "title": "본사 업무 안내", "greeting": "Здравствуйте! 모스크바에 오신 것을 환영합니다. 이곳에서 사용할 문서와 업무를 함께 정리해 두겠습니다.", "color": "#61473e", "look": {"hairStyle": "side", "hair": "#493d35", "skin": "#f1c8a7", "suit": "#414b56", "tie": "#895044", "glasses": "#685747", "badge": "#c2a879"}},
+      "documents": [], "tasks": []
+    },
+    "vladivostok": {
+      "city": "블라디보스토크", "country": "러시아", "locality": "VLADIVOSTOK · RUSSIA",
+      "room": "극동 항만 관제홀", "theme": "vladivostok",
+      "description": "극동 항만의 붉은 벽돌과 철골 보, 금각교를 바라보는 대형 아치창, 나침반 바닥과 조타대를 갖춘 관제홀입니다.",
+      "npc": {"name": "Anastasia Morozova", "localName": "아나스타시야 모로조바", "title": "극동 운항 업무 안내", "greeting": "Здравствуйте! 블라디보스토크 운항 지사입니다. 항만 업무와 필요한 문서 종류를 이곳에서 확인하실 수 있습니다.", "color": "#3f6064", "look": {"hairStyle": "ponytail", "hair": "#77513c", "skin": "#f4d3b8", "suit": "#42636c", "tie": null, "badge": "#d1b574"}},
+      "documents": [], "tasks": []
+    },
+    "london": {
+      "city": "런던", "country": "영국", "locality": "LONDON · UNITED KINGDOM",
+      "room": "오크 서가 해양 자료실", "theme": "london",
+      "description": "영국식 오크 패널과 높은 서가, 뾰족한 고딕 아치창, 벽난로와 녹색 가죽빛 열람석을 갖춘 해양 자료실입니다.",
+      "npc": {"name": "Oliver Bennett", "localName": "올리버 베넷", "title": "해양 협력 업무 안내", "greeting": "Hello, welcome to London. 문서 종류와 협력 업무를 찾으시면 안내해 드리겠습니다.", "color": "#3b584d", "look": {"hairStyle": "curly", "hair": "#614635", "skin": "#e9b997", "suit": "#3d534a", "tie": "#a07b46", "glasses": "#4e493f", "badge": "#d5c19b"}},
+      "documents": [], "tasks": []
+    },
+    "papendrecht": {
+      "city": "파펜드레흐트", "country": "네덜란드", "locality": "PAPENDRECHT · NETHERLANDS",
+      "room": "운하 옆 해양 설계 아틀리에", "theme": "papendrecht",
+      "description": "네덜란드 수로의 큰 격자창, 드러난 목재 보와 벽돌, 청백색 델프트풍 타일과 준설선 전시를 갖춘 설계 아틀리에입니다.",
+      "npc": {"name": "Sophie van Dijk", "localName": "소피 판 데이크", "title": "해양 공사 업무 안내", "greeting": "Welkom! 파펜드레흐트에 오신 것을 환영합니다. 프로젝트 문서와 작업 종류를 정리해서 안내하겠습니다.", "color": "#476671", "look": {"hairStyle": "bob", "hair": "#b18a58", "skin": "#f4d3b8", "suit": "#526d76", "tie": null, "badge": "#cd985d"}},
+      "documents": [], "tasks": []
+    },
+    "murmansk": {
+      "city": "무르만스크", "country": "러시아", "locality": "MURMANSK · RUSSIA",
+      "room": "북극 쇄빙선 브리지", "theme": "murmansk",
+      "description": "무르만스크의 북극 항해에서 착안한 선체 리브와 둥근 현창, 긴 항해 콘솔과 탐사 해도를 갖춘 쇄빙선 브리지입니다.",
+      "npc": {"name": "Mikhail Sokolov", "localName": "미하일 소콜로프", "title": "북극해 탐사 업무 안내", "greeting": "Здравствуйте! 무르만스크 탐사 운영실입니다. 탐사 관련 문서와 작업 목록을 여기에서 확인해 주세요.", "color": "#415866", "look": {"hairStyle": "crew", "hair": "#76695c", "skin": "#e9b997", "suit": "#405568", "tie": null, "vest": "#b08048", "badge": "#e0d6bb"}},
+      "documents": [], "tasks": []
+    },
+    "shanghai": {
+      "city": "상하이", "country": "중국", "locality": "SHANGHAI · CHINA",
+      "room": "강남식 월문 물류 접견당", "theme": "shanghai",
+      "description": "중국 강남 정원의 둥근 월문과 목재 격자, 붉은 등롱과 차탁을 갖춘 접견당입니다. 창 너머로 상하이의 풍경이 펼쳐집니다.",
+      "npc": {"name": "Chen Wei", "localName": "천웨이 · 陈伟", "title": "국제 물류 업무 안내", "greeting": "您好! 상하이 물류 운영실에 오신 것을 환영합니다. 문서 종류와 물류 업무 목록을 안내해 드리겠습니다.", "color": "#735346", "look": {"hairStyle": "short", "hair": "#272c2d", "skin": "#e9b997", "suit": "#4b5459", "tie": "#99634b", "badge": "#c6a77c"}},
+      "documents": [], "tasks": []
+    },
+    "tokyo": {
+      "city": "도쿄", "country": "일본", "locality": "TOKYO · JAPAN",
+      "room": "쇼지와 다다미 해운 접견실", "theme": "tokyo",
+      "description": "일본식 다다미와 종이 쇼지, 족자와 꽃을 둔 도코노마, 낮은 다탁과 작은 가레산스이 정원으로 꾸민 해운 접견실입니다.",
+      "npc": {"name": "Haruka Sato", "localName": "사토 하루카 · 佐藤 遥", "title": "해운 업무 안내", "greeting": "こんにちは! 도쿄 해운 업무 접견실입니다. 필요한 문서와 작업을 편하게 확인해 주세요.", "color": "#465b53", "look": {"hairStyle": "bun", "hair": "#292c29", "skin": "#f1c8a7", "suit": "#4e625b", "tie": null, "badge": "#d2c19c"}},
+      "documents": [], "tasks": []
+    },
+    "barcelona": {
+      "city": "바르셀로나", "country": "스페인", "locality": "BARCELONA · SPAIN",
+      "room": "카탈루냐 모더니즘 프로젝트실", "theme": "barcelona",
+      "description": "바르셀로나의 모더니즘에서 착안한 가지형 기둥과 색유리, 카탈루냐식 벽돌 볼트, 트렌카디스풍 모자이크와 곡선 벤치를 갖춘 프로젝트실입니다.",
+      "npc": {"name": "Lucía Ferrer", "localName": "루시아 페레르", "title": "해상풍력 업무 안내", "greeting": "Hola, benvinguts! 바르셀로나 프로젝트실입니다. 해상풍력 문서와 작업 종류를 모아 안내해 드리겠습니다.", "color": "#866047", "look": {"hairStyle": "long", "hair": "#4b332b", "skin": "#d9a37f", "suit": "#8a674e", "tie": null, "badge": "#ddd2b6"}},
+      "documents": [], "tasks": []
+    }
+  }
+}

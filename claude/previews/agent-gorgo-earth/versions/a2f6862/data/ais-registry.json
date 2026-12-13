@@ -1,0 +1,252 @@
+{
+  "source": {
+    "repository": "clavef/ais",
+    "commit": "a802c7c855de90e34aef87e52f992de5b3118abd"
+  },
+  "trackers": {
+    "main": [
+      {
+        "mmsi": "339301760",
+        "imo": "1043762",
+        "name": "FENG HAI",
+        "category": "PANDA",
+        "callsign": "6YXY6",
+        "flag": "Jamaica"
+      },
+      {
+        "mmsi": "630001287",
+        "imo": "1040978",
+        "name": "HAI RUN SHENG DA",
+        "category": "PANDA",
+        "callsign": "J5BG3",
+        "flag": "Guinea-Bissau"
+      },
+      {
+        "mmsi": "339301980",
+        "imo": "1183366",
+        "name": "ZHONG LING FA ZHAN",
+        "category": "PANDA",
+        "callsign": "6YYE9",
+        "flag": "Jamaica"
+      },
+      {
+        "mmsi": "352001987",
+        "imo": "9976240",
+        "name": "MAO GANG QUAN ZHOU",
+        "category": "PANDA",
+        "callsign": "3E2822",
+        "flag": "Panama"
+      },
+      {
+        "mmsi": "630001293",
+        "imo": "1066491",
+        "name": "TIAN HUI JI YUN",
+        "category": "PANDA",
+        "callsign": "J5BG9",
+        "flag": "Guinea-Bissau"
+      },
+      {
+        "mmsi": "352004246",
+        "imo": "1072103",
+        "name": "YUAN RUI JI YUN",
+        "category": "PANDA",
+        "callsign": "3E7730",
+        "flag": "Panama"
+      },
+      {
+        "mmsi": "352001689",
+        "imo": "8357332",
+        "name": "JI YUN 16",
+        "category": "PANDA",
+        "callsign": "3E2709",
+        "flag": "Panama"
+      },
+      {
+        "mmsi": "273411580",
+        "imo": "9489481",
+        "name": "AKADEMIK KAZANIN",
+        "category": "MAGE",
+        "callsign": "UBXQ6",
+        "flag": "Russia"
+      },
+      {
+        "mmsi": "273419970",
+        "imo": "9150224",
+        "name": "ALMAZ",
+        "category": "MAGE",
+        "callsign": "UBWQ4",
+        "flag": "Russia"
+      },
+      {
+        "mmsi": "273381250",
+        "imo": "8702331",
+        "name": "FEDOR KOVROV",
+        "category": "MAGE",
+        "callsign": null,
+        "flag": null
+      },
+      {
+        "mmsi": "273413550",
+        "imo": "8705010",
+        "name": "NIKOLAY TRUBYATCHINSKY",
+        "category": "MAGE",
+        "callsign": null,
+        "flag": null
+      },
+      {
+        "mmsi": "273454880",
+        "imo": "9182057",
+        "name": "SAPFIR",
+        "category": "MAGE",
+        "callsign": "UBUS5",
+        "flag": "Russia"
+      },
+      {
+        "mmsi": "351517000",
+        "imo": "9274288",
+        "name": "VALIANT",
+        "category": "OCEAN_ACE",
+        "callsign": "3EBG4",
+        "flag": "Panama"
+      },
+      {
+        "mmsi": "441382000",
+        "imo": "9279707",
+        "name": "GOLDSTAR SHINE",
+        "category": "OCEAN_ACE",
+        "callsign": "D7WC",
+        "flag": "Republic of Korea"
+      },
+      {
+        "mmsi": "538011944",
+        "imo": "9397250",
+        "name": "HS GLORY",
+        "category": "OCEAN_ACE",
+        "callsign": "V7A3703",
+        "flag": "Marshall Islands"
+      },
+      {
+        "mmsi": "577740000",
+        "imo": "9196826",
+        "name": "GREAT WENWU",
+        "category": "OCEAN_ACE",
+        "callsign": "YJRY9",
+        "flag": "Vanuatu"
+      },
+      {
+        "mmsi": "249364000",
+        "imo": "9592848",
+        "name": "FORTE",
+        "category": "BOSKALIS",
+        "callsign": "9HA4216",
+        "flag": "Malta"
+      },
+      {
+        "mmsi": "248201000",
+        "imo": "9618783",
+        "name": "BOKA VANGUARD",
+        "category": "BOSKALIS",
+        "callsign": "9HA6549",
+        "flag": "Malta"
+      },
+      {
+        "mmsi": "352007048",
+        "imo": "9958298",
+        "name": "AEOLUS",
+        "category": "NORTH_LNG",
+        "callsign": "3EA2539",
+        "flag": "Panama"
+      },
+      {
+        "mmsi": "352007046",
+        "imo": "9958315",
+        "name": "NELEUS",
+        "category": "NORTH_LNG",
+        "callsign": "3EA2537",
+        "flag": "Panama"
+      },
+      {
+        "mmsi": "352007049",
+        "imo": "9958303",
+        "name": "MELICERTES",
+        "category": "NORTH_LNG",
+        "callsign": "3EA2540",
+        "flag": "Panama"
+      },
+      {
+        "mmsi": "352007047",
+        "imo": "9958327",
+        "name": "ONEIROI",
+        "category": "NORTH_LNG",
+        "callsign": "3EA2538",
+        "flag": "Panama"
+      }
+    ],
+    "kyowa": [
+      {
+        "mmsi": "538008048",
+        "imo": "9820790",
+        "name": "KYOWA STORK",
+        "category": "KYOWA",
+        "callsign": "V7IM5",
+        "flag": "Marshall Islands"
+      },
+      {
+        "mmsi": "431423000",
+        "imo": "9385219",
+        "name": "TROPICAL ISLANDER",
+        "category": "KYOWA",
+        "callsign": "7JYD",
+        "flag": null
+      },
+      {
+        "mmsi": "356333000",
+        "imo": "9255919",
+        "name": "CORAL ISLANDER 2",
+        "category": "KYOWA",
+        "callsign": "HORQ",
+        "flag": null
+      },
+      {
+        "mmsi": "538003835",
+        "imo": "9464132",
+        "name": "KYOWA ROSE",
+        "category": "KYOWA",
+        "callsign": "V7TM9",
+        "flag": null
+      },
+      {
+        "mmsi": "538003446",
+        "imo": "9442093",
+        "name": "KYOWA ORCHID",
+        "category": "KYOWA",
+        "callsign": "V7QV6",
+        "flag": null
+      },
+      {
+        "mmsi": "620800453",
+        "imo": "8926327",
+        "name": "HIROYUKI",
+        "category": "KYOWA",
+        "callsign": "D6A4453",
+        "flag": "Comoros"
+      },
+      {
+        "mmsi": "538010339",
+        "imo": "9950301",
+        "name": "KYOWA EAGLE",
+        "category": "KYOWA",
+        "callsign": "V7A5912",
+        "flag": null
+      },
+      {
+        "mmsi": "538007922",
+        "imo": "9820788",
+        "name": "KYOWA FALCON",
+        "category": "KYOWA",
+        "callsign": "V7TR3",
+        "flag": "Marshall Islands"
+      }
+    ]
+  }
+}

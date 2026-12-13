@@ -1,0 +1,194 @@
+[
+ {
+  "key": "busan",
+  "label": "부산",
+  "map": "busan",
+  "places": [
+   {
+    "id": "skybiz",
+    "name": "센텀스카이비즈 35층",
+    "number": 1
+   },
+   {
+    "id": "centum-school",
+    "name": "센텀초중고",
+    "number": 2
+   },
+   {
+    "id": "imm-jungang",
+    "name": "출입국외국인청 · 중앙동",
+    "number": 3
+   },
+   {
+    "id": "imm-gamcheon",
+    "name": "출입국외국인청 · 감천",
+    "number": 4
+   },
+   {
+    "id": "bpa",
+    "name": "부산항만공사",
+    "number": 5
+   },
+   {
+    "id": "mof-busan",
+    "name": "부산지방해양수산청",
+    "number": 6
+   },
+   {
+    "id": "quarantine",
+    "name": "국립부산검역소",
+    "number": 7
+   },
+   {
+    "id": "newport-cfs",
+    "name": "신항 CFS 단지",
+    "number": 8
+   },
+   {
+    "id": "sajik",
+    "name": "사직 종합운동장",
+    "number": 9
+   },
+   {
+    "id": "asiad",
+    "name": "부산아시아드주경기장",
+    "number": 10
+   },
+   {
+    "id": "bifc",
+    "name": "부산국제금융센터(BIFC) · 한국거래소",
+    "number": 11
+   },
+   {
+    "id": "cinema-center",
+    "name": "영화의전당",
+    "number": 12
+   },
+   {
+    "id": "concert-hall",
+    "name": "부산콘서트홀",
+    "number": 13
+   },
+   {
+    "id": "haeundae-library",
+    "name": "해운대도서관",
+    "number": 14
+   },
+   {
+    "id": "pier7",
+    "name": "북항 7부두 · 인터지스",
+    "number": 15
+   }
+  ]
+ },
+ {
+  "key": "korea",
+  "label": "대한민국",
+  "map": "korea",
+  "places": [
+   {
+    "id": "cheomseongdae",
+    "name": "경주 첨성대",
+    "number": 16
+   },
+   {
+    "id": "cheongwadae",
+    "name": "서울 청와대",
+    "number": 17
+   },
+   {
+    "id": "icheon-semi",
+    "name": "이천 반도체 단지",
+    "number": 18
+   },
+   {
+    "id": "asan-display",
+    "name": "아산 탕정 디스플레이 단지",
+    "number": 19
+   },
+   {
+    "id": "pohang-steel",
+    "name": "포항제철소",
+    "number": 20
+   },
+   {
+    "id": "ulsan-battery",
+    "name": "울산 2차전지 공장 단지",
+    "number": 21
+   },
+   {
+    "id": "kori-nuclear",
+    "name": "고리원자력본부",
+    "number": 22
+   },
+   {
+    "id": "busan-station",
+    "name": "부산 (상세 지도 입구)",
+    "number": 23
+   },
+   {
+    "id": "jindo",
+    "name": "진도 해상풍력단지",
+    "number": 24
+   },
+   {
+    "id": "snc-logix",
+    "name": "SNC LOGIX · 서울 본사",
+    "number": 25
+   }
+  ]
+ },
+ {
+  "key": "world",
+  "label": "국가",
+  "map": "world",
+  "places": [
+   {
+    "id": "korea",
+    "name": "대한민국 (입장)",
+    "number": 26,
+    "via": "korea"
+   },
+   {
+    "id": "moscow",
+    "name": "모스크바 · PANDA EXPRESS LINE 본사",
+    "number": 27
+   },
+   {
+    "id": "vladivostok",
+    "name": "블라디보스토크 · PANDA EXPRESS LINE 운항 지사",
+    "number": 28
+   },
+   {
+    "id": "london",
+    "name": "런던 · IMCA",
+    "number": 29
+   },
+   {
+    "id": "papendrecht",
+    "name": "파펜드레흐트 · BOSKALIS",
+    "number": 30
+   },
+   {
+    "id": "murmansk",
+    "name": "무르만스크 · MARINE ARCTIC GEOLOGICAL EXPEDITION",
+    "number": 31
+   },
+   {
+    "id": "shanghai",
+    "name": "상하이 · LOGOPER ASIA",
+    "number": 32
+   },
+   {
+    "id": "tokyo",
+    "name": "도쿄 · MOL",
+    "number": 33
+   },
+   {
+    "id": "barcelona",
+    "name": "바르셀로나 · EOLOS",
+    "number": 34
+   }
+  ]
+ }
+]

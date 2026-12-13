@@ -1,0 +1,155 @@
+[
+  {
+    "id": "centum-school",
+    "name": "센텀초중고",
+    "address": "부산광역시 해운대구 해운대로 246 (센텀고등학교 위치)",
+    "query": [
+      "센텀고등학교"
+    ],
+    "lon": 129.1275874,
+    "lat": 35.1767382,
+    "matched": "센텀고등학교, 센텀북대로, 재송동, 재송1동, 해운대구, 부산광역시, 48059, 대한민국",
+    "matchedQuery": "센텀고등학교",
+    "osm": "way/757681277",
+    "insideBusanMap": true,
+    "source": "OpenStreetMap Nominatim · 센텀고등학교 공식 학교약도",
+    "sourceUrl": "https://school.busanedu.net/centum-h/lm/location/view.do?mi=612628",
+    "coordinateSource": "https://www.openstreetmap.org/way/757681277",
+    "license": "ODbL-1.0",
+    "checkedAt": "2026-11-10",
+    "locationNote": "게임 속 통합 학교. 실제 센텀고등학교 위치를 사용합니다."
+  },
+  {
+    "id": "sajik",
+    "name": "사직 종합운동장 (체육시설)",
+    "query": [
+      "부산사직종합운동장",
+      "사직종합운동장",
+      "사직야구장"
+    ],
+    "lon": 129.061484,
+    "lat": 35.194192,
+    "matched": "사직야구장, 사직로, 사직2동, 동래구, 부산광역시, 47856, 대한민국",
+    "matchedQuery": "사직야구장",
+    "osm": "way/175902789",
+    "insideBusanMap": true,
+    "source": "OpenStreetMap Nominatim",
+    "sourceUrl": "https://nominatim.openstreetmap.org/",
+    "license": "ODbL-1.0",
+    "checkedAt": "2026-11-05",
+    "locationNote": "사직 종합운동장 단지 안의 사직야구장 지점으로 찾았다."
+  },
+  {
+    "id": "asiad",
+    "name": "부산아시아드주경기장",
+    "query": [
+      "부산아시아드주경기장",
+      "아시아드주경기장",
+      "부산광역시 연제구 월드컵대로 344"
+    ],
+    "lon": 129.081433,
+    "lat": 35.186045,
+    "matched": "월드컵대로, 연산5동, 연제구, 부산광역시, 47540, 대한민국",
+    "matchedQuery": "부산광역시 연제구 월드컵대로 344",
+    "osm": "way/1574162600",
+    "insideBusanMap": true,
+    "source": "OpenStreetMap Nominatim",
+    "sourceUrl": "https://nominatim.openstreetmap.org/",
+    "license": "ODbL-1.0",
+    "checkedAt": "2026-11-05",
+    "unverified": true,
+    "locationNote": "경기장 이름으로는 찾지 못해 주소(월드컵대로 344)의 도로 대표점을 썼다 — 실제 경기장 위치와 다를 수 있다."
+  },
+  {
+    "id": "bifc",
+    "name": "부산국제금융센터(BIFC) · 한국거래소",
+    "query": [
+      "부산국제금융센터",
+      "부산광역시 남구 문현금융로 40"
+    ],
+    "lon": 129.065675,
+    "lat": 35.147222,
+    "matched": "부산국제금융센터, 40, 문현금융로, 문현혁신도시, 문현2동, 남구, 부산광역시, 47362, 대한민국",
+    "matchedQuery": "부산국제금융센터",
+    "osm": "way/498976943",
+    "insideBusanMap": true,
+    "source": "OpenStreetMap Nominatim",
+    "sourceUrl": "https://nominatim.openstreetmap.org/",
+    "license": "ODbL-1.0",
+    "checkedAt": "2026-11-05"
+  },
+  {
+    "id": "cinema-center",
+    "name": "영화의전당",
+    "query": [
+      "영화의전당",
+      "부산광역시 해운대구 수영강변대로 120"
+    ],
+    "lon": 129.126659,
+    "lat": 35.171219,
+    "matched": "영화의전당, 120, 수영강변대로, 우2동, 해운대구, 부산광역시, 48058, 대한민국",
+    "matchedQuery": "영화의전당",
+    "osm": "node/5478364332",
+    "insideBusanMap": true,
+    "source": "OpenStreetMap Nominatim",
+    "sourceUrl": "https://nominatim.openstreetmap.org/",
+    "license": "ODbL-1.0",
+    "checkedAt": "2026-11-05"
+  },
+  {
+    "id": "concert-hall",
+    "name": "부산콘서트홀 (부산시민공원)",
+    "query": [
+      "부산콘서트홀",
+      "부산시민공원"
+    ],
+    "lon": 129.054218,
+    "lat": 35.16943,
+    "matched": "부산콘서트홀, 부산시민공원 기억의 숲길, 연지동, 부산진구, 부산광역시, 47130, 대한민국",
+    "matchedQuery": "부산콘서트홀",
+    "osm": "way/1335350957",
+    "insideBusanMap": true,
+    "source": "OpenStreetMap Nominatim",
+    "sourceUrl": "https://nominatim.openstreetmap.org/",
+    "license": "ODbL-1.0",
+    "checkedAt": "2026-11-05"
+  },
+  {
+    "id": "haeundae-library",
+    "name": "해운대도서관",
+    "query": [
+      "부산광역시립해운대도서관",
+      "부산광역시 해운대구 양운로 183"
+    ],
+    "lon": 129.1689621,
+    "lat": 35.1779834,
+    "matched": "해운대도서관, 양운로, 좌3동, 해운대구, 부산광역시",
+    "matchedQuery": "OSM way 947992552 lookup",
+    "osm": "way/947992552",
+    "insideBusanMap": true,
+    "source": "OpenStreetMap Nominatim; 부산광역시립해운대도서관 공식 오시는길",
+    "sourceUrl": "https://www.openstreetmap.org/way/947992552",
+    "address": "부산광역시 해운대구 양운로 183",
+    "addressSource": "https://home.pen.go.kr/haeundaelib/lm/location/locationMapView.do?mi=12074",
+    "license": "ODbL-1.0",
+    "checkedAt": "2026-11-07"
+  },
+  {
+    "id": "pier7",
+    "name": "북항 7부두 · 인터지스",
+    "query": [
+      "부산항 북항 제7부두",
+      "인터지스 북항 7부두"
+    ],
+    "lon": 129.0656675,
+    "lat": 35.1230203,
+    "matched": "부산항제7부두 (네이버지도 장소 16867949) · 사용자 현장 사진 F03 EXIF GPS",
+    "source": "사용자 제공 현장 사진 EXIF GPS (2026-11-10 촬영) · 네이버지도 부산항제7부두 · 인터지스 북항 7부두 사업장 안내",
+    "sourceUrl": "https://www.intergis.co.kr/kor/CMS/Contents/Contents.do?mCode=MN011",
+    "address": "부산광역시 남구 우암로 279 (운영사 표기 · 지도 POI는 우암로 263)",
+    "locationNote": "지도 핀은 사진 촬영 위치(부두 안쪽) 기준이며 정문·선석 끝점이 아닙니다. 상세 3D 장면의 치수·배치는 설계 2단계 전의 잠정값입니다.",
+    "insideBusanMap": true,
+    "license": "사용자 제공 자료 · 공개 지도 참고",
+    "checkedAt": "2026-11-13"
+  }
+]

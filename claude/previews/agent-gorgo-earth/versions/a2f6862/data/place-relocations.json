@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "note": "빈 장소는 지도에서 제거하되 기존 자료·업무·기억은 새 장소에서 읽습니다. 원본 파일은 이동·삭제하지 않습니다.",
+  "moves": {
+    "busan-science": "centum-school",
+    "pnu": "centum-school",
+    "hrdk-busan": "skybiz",
+    "customs": "skybiz",
+    "intergis-7": "skybiz"
+  }
+}

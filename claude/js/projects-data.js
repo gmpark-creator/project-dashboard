@@ -879,25 +879,17 @@ const PROJECTS = [
     start: '2026-11-03',
     latest: '2026-12-02',
     progress: 1,
-    link: 'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/',
+    link: 'previews/agent-gorgo-earth/versions/a2f6862/?map=world',
     preview: { type:'embed', height:640, items:[
-      { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/', label:'정적 미리보기 (newton '+'bcfa605'+', G44 시점) · ★설치 앱 최신은 codex a2f6862 (12-02) — 그 뒤 기능(진도 해상풍력 애니메이션 1편·2편 A판/C판 · 부산 7부두 VesselCore 접안 선박 보기: 외관·화물창·탱크 액체·밤 조명·계류줄·이 배로 입출항 보기 · G45~G53·세계 사무실·선박 브릿지·SNC LOGIX 경영진 사무실·선박 자동차 이동·해운대 도서관 열람실·부산 7부두 3D 하역·센텀 VesselCore 실행·세계지도 장소 모형 등)은 설치 앱에서만 — G44: 안내원이 엑셀 원본 직접 보기(칸 정보+화면 그림) · G42: 첨부가 대화를 막지 않음·첨부 빼기·.xls 직접 읽기·엑셀 음영 · G40: 안내원이 엑셀·양식 채우기·워드·PPT·PDF 파일 생성, Claude 생각 깊이 · G39: 늘 보이는 업데이트 단추 · G38: 스캔 PDF(여권 사본) 인식 · G37: 안내원 모델 선택(Claude 기본 Opus 5.5) · G36: 안내원 작업함·지도 위 업무함(설치형에서 동작) · G35: 선박 작게 + 어느 지도에서든 현재 위치 표지(미리보기는 AIS 저장본) · 광안대교 끼임 수정 · 구름·바다 물결 · G34: 세계 지도·룸 25곳·안내원 50명' },
-      { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/?map=world', label:'세계 지도 바로 열기 — AIS 선박 22척 실위치 · 핀 = 비행기' },
-      { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo-earth/?map=busan', label:'부산 상세 지도 바로 열기 — 센텀 스카이비즈에서 시작 · 걷기 · 업무 거점 9곳' },
-      { url:'https://gmpark-creator.github.io/project-dashboard/claude/previews/agent-gorgo/', label:'(이전) 11-03 2D 도트 부산 필드맵' }
+      { url:'previews/agent-gorgo-earth/versions/a2f6862/?map=world', label:'최신 고르고월드 웹 미리보기 · a2f6862 (12월 2일)' }
     ]},
-    summary: '탑다운 2D 도트 RPG 형식으로 부산 지도 위를 캐릭터 「에이전트 고르고」가 걸어 다니고,\n'
-           + '업무 장소(센텀시티 사무실, 부산출입국·외국인청, 진해 신항 CFS)에 들어가면 해당 업무 화면이 뜨는 개인 업무 도구.\n'
-           + '지형은 OpenStreetMap 실측(진해 신항 서컨테이너부두 ~ 해운대), 그림체는 아기자기한 오리지널 도트.\n'
-           + '1단계는 지도와 캐릭터의 미적 완성도. 업무 모듈(인보이스, EDI 정정신청서, 선원명부)은 디렉터 지시에 따라 순차 추가.',
-    method: '외부 이미지 없이 모든 타일·건물·캐릭터를 코드로 픽셀 생성(오리지널 도트, 장르 문법만 차용). '
-          + '부산 지형은 데포르메 폴리곤(낙동강·을숙도·영도·북항·수영강·해운대)을 타일로 래스터화하고, 다리·항만·산·주택가·도심을 규칙 기반으로 배치한다.',
-    stack: ['Vanilla JS', 'Three.js', 'Node.js 로컬 서버', 'Git 자료 동기화', 'HTML5 · CSS'],
+    summary: '세계에서 한반도와 부산으로 이동하는 3D 업무 지도다. 웹 미리보기는 최신 설치판 a2f6862 기준으로 세계지도 장소 모형과 사무실, 전국 철도, 부산 7부두의 3D 하역과 입출항 재생을 제공한다.',
+    method: '세계지도에서 한국을 선택해 전국 지도로 이동하고, 부산 상세 지도에서 북항 7부두를 연다. 웹 AIS는 위치 저장본을 사용한다. 진도 해상풍력 1·2편, VesselCore 선박, AI 연결, 업무 자료는 Windows 설치 앱에서 연다.',
+    stack: ['Three.js', 'Vanilla JS', 'HTML5 · CSS', 'Node.js 로컬 서버', 'Git 자료 동기화'],
     stackDetail: [
-      { area: '지형 생성', tech: 'Vanilla JS', how: 'mapgen.js — 부산 데포르메 폴리곤을 150×90 타일로 래스터화하고, 강·산·도심·해변·항만·도로(물 위면 다리)를 순서대로 깔아 지형을 만든다. 노드에서도 돌아가는 순수 데이터 모듈.' },
-      { area: '픽셀 아트', tech: 'Canvas 2D', how: 'art.js — 타일, 나무, 산복도로 주택, 유리 타워, 크레인, 컨테이너, 랜드마크(사무실·출입국청·부산역·부산타워·등대)를 코드로 픽셀 단위로 그린다.' },
-      { area: '캐릭터', tech: 'Canvas 2D', how: 'gorgo.js — 16×21 치비 도트, 4방향 × 4프레임 걷기 + 눈 깜빡임.' },
-      { area: '게임 루프 · UI', tech: 'Vanilla JS, HTML5 · CSS', how: 'game.js — 키보드/클릭/모바일 조이스틱 이동, 충돌, 카메라, y정렬, 배·갈매기, 현수교 케이블, 미니맵, 업무 존 패널.' },
+      { area: '3D 지도와 이동', tech: 'Three.js · OSM · Mapzen', how: '세계와 한반도, 부산 지형을 렌더링하고 지역에 따라 비행기, 기차, 자동차로 이동한다.' },
+      { area: '부산 7부두', tech: 'Three.js · JavaScript', how: '선박 접안과 크레인·장비 작업을 시뮬레이션한다. 72·73번 선석의 입항과 출항도 재생할 수 있다.' },
+      { area: 'Windows 앱 기능', tech: 'Node.js · Git', how: '설치 앱에서 VesselCore 모델을 불러오고, 개인 PC의 업무 기록과 AI 연결을 관리한다.' }
     ],
     issues: [
       { type:'완료', title:'진도 해상풍력 2편 「설치와 운영」 A판·C판 (12-02 노트북 Claude, afe9b0f · 배포 41d1f93)', desc:'6분 54초 · 장 9개 · 자막 58개 · 자료 카드 22장(화면 오른쪽). 콘티 8~11단원 + 실무자 증언 본편: #2·#5 해상 설치(해무 대기·안전회의·침추→중간부이→메인부이→침추 #3·추가 체인) · #2 여름 수색·인양·재설치 · #6·#7·#8 증설 · 진도항로표지사무소 준공확인(설치일≠확인일) · 라이다·등명기 Fl(5) 20s·AIS · 남도드림 통선 월 점검(블루투스 점등·DGPS 허가/실측) · #5 유실·표류·애월 인양·복구 · 변경 절차 · 3편 예고. 진도 로비 「2편 · A판」「2편 · C판」. 검사 6종 PASS, 노트북 설치 앱 41d1f93 확인.' },
