@@ -1029,9 +1029,9 @@ const PROJECTS = [
     platform: 'Windows x64 데스크탑 앱',
     status: 'in-progress',
     start: '2026-11-18',
-    latest: '2026-12-09',
+    latest: '2026-12-16',
     link: 'https://gmpark-creator.github.io/vesselcore-releases/',
-    summary: 'VesselCore 0.21.0을 Windows 설치본과 자동 업데이트 채널로 배포했다. CSP, Port Formalities, Ship Technical, AIS Ship Tracker, 입출항신고의 다섯 작업 화면을 제공한다. 입출항신고는 MCIQ 신고 화면 13장에 넣을 값과 출처를 배별로 정리하고, CSP 적재 플랜에서는 선수·선미 흘수를 예측한다.',
+    summary: 'VesselCore 0.27.0을 Windows 설치본과 자동 업데이트 채널로 배포했다. CSP, Port Formalities, Ship Technical, AIS Ship Tracker, 입출항신고, Bridge View의 여섯 작업 화면을 제공한다. 12-16에는 FENG HAI를 CSP와 Ship Technical에 추가했다. 입출항신고는 MCIQ 신고 화면 13장에 넣을 값과 출처를 배별로 정리하고, CSP 적재 플랜에서는 선수·선미 흘수를 예측한다.',
     method: '자료 건수는 2026-12-04 노트북 실사용 작업공간의 스냅샷이다. 시험용 자료는 집계에서 제외했다. 업무 원본과 인원 기록은 로컬 및 비공개 작업공간에서 관리한다.',
     inventory: [
       { area: 'CSP · 선박 정의와 플랜', detail: '선박 정의 3척·개정 7건(활성 1건), 저장 플랜 3건(CLL 기반 2건, BAPLIE 1.5 입력 스냅샷 1건). 선박 제원·베이/열/단·20′/40′ 슬롯·해치·거주구·스택 중량·적재 규칙과 개정 이력을 관리한다.' },
@@ -1059,11 +1059,14 @@ const PROJECTS = [
       { area: '테스트·개발 협업', tech: 'node:test, Playwright, Git, PowerShell, Codex, Claude', how: '파서·계산·동기화는 node:test, 설치본·원본 열기·3D·화면 조작은 Playwright로 검증한다. Codex와 Claude가 설계·구현·검수를 나눴고 Git 브랜치와 작업 인계 문서로 변경을 기록했다.' }
     ],
     issues: [
+      { type:'완료', title:'FENG HAI(IMO 1043762, FHAI) CSP·Ship Technical 추가 (12-16 노트북, Claude × Codex)', desc:'바탕화면 feng hai 자료 5종으로 추가하고 모든 PC에 동기화했다(앱 버전은 0.27.0 그대로, 자료만). CSP 선박 정의: 빈 베이플랜 칸 1,354개(갑판 738·창내 616)와 40′ 664칸이 배치도 용량표와 bay마다 일치, bay LCG·row TCG·tier VCG, 화물창 5개, 해치 묶음 8, 선미 거주구(BAY31–33 사이). Ship Technical: 등록 증서(2026-01-22 만료), 치수 48, 도면 3, 탱크 51기+화물창 5(2회 독립 판독 차이 0), 탱크 3D. Codex가 CSP 정의를 원본과 독립 대조해 BLOCK → 거주구 실측·BAY18 40′ LCG 불일치 기록 등 보정 후 반영. 공유 저장소 왕복 확인.' },
+      { type:'이슈', title:'FENG HAI · 본선 자료 필요', desc:'허용 스택 중량표(배치도 2~6쪽은 적하 조건이라 한도가 아님 — 지금은 앱 공통 규칙의 ZLFZ 차용 후보), 갱신 등록증, 조선소 표기 확인(등록증 UNIVERSE / 제원표 GLOBAL SHIPBUILDING YANGZHOU), 해치 덮개 패널·냉동 소켓, 윗층 거주구 폭(GA). 원본 배치도의 40′ LCG 표는 BAY02·30이 갑판·창내 값이 바뀌어 있고 BAY18은 20′ 평균과 다름 — 정의는 평균을 씀.' },
       { type:'이슈', title:'입출항신고 · 자료에 없는 MCIQ 값', desc:'GEO ENERGY는 MCIQ 선박종류·운항선사 코드, 선장 선원수첩 번호, MMSI, P&I·보장증명서, 연료 탱크 용량, 평형수관리계획서 관련 응답이 받은 증서에 없어 확인 필요로 남아 있다. MCIQ 코드표를 받으면 코드 후보를 자동으로 붙일 수 있다.' },
       { type:'이슈', title:'실선 계산에 필요한 본선 자료', desc:'도식 3D, 탱크·장비·증서 정보까지 등록했다. 선박별 복원성·종강도 검증에는 승인 자료가 필요하다.' },
       { type:'이슈', title:'PSC 화면 적용 범위', desc:'대표선 한 척의 구역별 점검 참고 화면이 구현됐다. 선박별 검사 이력과 전체 점검표는 구현 범위에 추가할 단계다.' }
     ],
     milestones: [
+      { date:'2026-12-16', title:'FENG HAI 추가 · CSP 선박 정의 + Ship Technical (Claude × Codex)', desc:'빈 베이플랜·컨테이너 배치도·용적도·등록증·제원표로 1,354 TEU 선박 정의와 증서·치수·도면·탱크 대장을 만들고, Codex 독립 대조와 공유 저장소 왕복 확인을 거쳐 모든 PC에 동기화했다.' },
       { date:'2026-12-09', title:'0.21.0 · 원본 양식 PC 간 공유 · 업체 정보 · 표지 신청자', desc:'원본 양식 폴더가 없는 PC에서 업체부호·주소가 빠지고 서식·표지 이름·서명이 기본 양식으로 바뀌던 문제를 원본 양식 공유로 해결했다. 업체 정보는 기본(기존 양식) 고정값과 이름을 붙여 저장한 값 중에서 고르고, 동의서 표지는 내 이름·서명과 다른 신청자 중에서 고른다.', isCore:true },
       { date:'2026-12-09', title:'0.20.0 · 부두출입증 동의서 HWP+PDF · 기본 정보 저장', desc:'항만공사 부두출입증 동의서 명단을 한글과 PDF로 함께 저장한다. 한글 양식(기관 양식의 표를 비운 빈 양식)을 앱에 넣어 어느 PC에서나 한글 파일이 나오고, 원본 양식에 남아 있던 예시 인원 글자가 결과 파일에 섞이지 않게 했다. 주소 등 기본 정보와 세관 방문대상자를 저장해 골라 쓰며 PC 간 동기화된다.', isCore:true },
       { date:'2026-12-07', title:'0.19.1 · 입출항신고 화면을 MCIQ 캡처 그대로 재현', desc:'MCIQ 신고 화면 모양 그대로 값을 칸 안에 적고, 증서·신고업체·Port of call·항차 입력·확인 필요를 색 음영으로 구분한다.', isCore:true },
